@@ -15,6 +15,8 @@ yooo dat me on my pfp im soooo~ cute
 
 
   ⠀ ⠀⠀ ⠀⠀ ⠀⠀ ⠀⠀ ⠀[zanie]()⠀ ⠀ily guys
+  
+  ⠀ ⠀⠀   &  ⠀ ⠀ ⠀friends in followings !!
 </details>
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 
