@@ -18,6 +18,8 @@ yooo dat me on my pfp im soooo~ cute
   
   ⠀ ⠀⠀   &  ⠀ ⠀ ⠀friends in followings !!
 </details>
+
+im slow and take time to respond to promised things sorri
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 
 
