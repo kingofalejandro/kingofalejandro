@@ -4,7 +4,7 @@
     
     
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<[rentry](https://rentry.co/sonadowling)3  ⠀⠀⠀⠀  [ata](https://kingofalejandro.atabook.org/)　 
-remii ou branzie
+ou branzie
 
 <details>
   <summary></summary>
