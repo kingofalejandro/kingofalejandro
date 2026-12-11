@@ -19,7 +19,7 @@ ou branzie <img src="https://files.catbox.moe/lrto8z.png" width="100">
   ⠀ ⠀⠀   &  ⠀ ⠀ ⠀friends in followings !!
 </details>
 
-im slow and take time to respond to promised things sorri
+
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 
 
