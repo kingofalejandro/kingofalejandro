@@ -14,7 +14,7 @@ ou branzie <img src="https://files.catbox.moe/lrto8z.png" width="100">
 
 
 
-  ⠀ ⠀⠀ ⠀⠀ ⠀⠀ ⠀⠀ ⠀[zanie]()⠀ ⠀ily guys
+  ⠀ ⠀⠀ ⠀⠀ ⠀⠀ ⠀⠀ ⠀[zanie](https://github.com/fIameo)⠀ ⠀ily guys
   
   ⠀ ⠀⠀   &  ⠀ ⠀ ⠀friends in followings !!
 </details>
